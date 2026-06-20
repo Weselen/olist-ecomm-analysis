@@ -1,0 +1,87 @@
+
+
+{
+   "retail": {
+    "numeric": "median",
+    "string": "unknown",
+    "boolean": false,
+    "datetime": "drop",
+    "id": "drop",
+    "column_overrides": {
+        "unit_price": "drop",
+        "price": "drop",
+        "status": "unknown",
+        "review_comment_message": "drop",
+        "review_comment_title": "drop",
+        "customer_zip_code_prefix": "drop",
+        "seller_zip_code_prefix": "drop",
+        "product_name_lenght": "drop",
+        "product_description_lenght": "drop",
+        "product_photos_qty": "drop",
+        "order_approved_at": null,                                                                                           
+        "order_delivered_carrier_date": null,                                                                                
+        "order_delivered_customer_date": null 
+    },
+    "column_aliases": {
+        "order_number":                "order_id",
+        "transaction_id":              "order_id",
+        "buyer_name":                  "customer_name",
+        "client_name":                 "customer_name",
+        "order_total":                 "total",
+        "sale_amount":                 "total",
+        "qty":                         "quantity",
+        "purchase_date":               "order_date",
+        "sale_date":                   "order_date",
+        "date":                        "order_date",
+        "order_status":                "status",
+        "order_purchase_timestamp":    "order_date",
+        "order_delivered_customer_date": "delivery_date",
+        "order_estimated_delivery_date": "estimated_delivery_date",
+        "payment_value":               "total",
+        "price":                       "item_price",
+        "freight_value":               "freight",
+        "product_category_name":       "category",
+        "customer_city":               "city",
+        "customer_state":              "state",
+        "seller_city":                 "seller_city",
+        "seller_state":                "seller_state"
+    }
+  },
+    "service" : {
+        "numeric": "median",
+        "string": "drop",
+        "boolean": false,
+        "datetime": "drop",
+        "id": "drop",
+        "column_overrides": {
+            "service_fee": "drop",
+            "total_cost": "drop"
+
+        }
+    },
+    "hospitality" : {
+        "numeric": "median",
+        "string": "drop",
+        "boolean": false,
+        "datetime": "drop",
+        "id": "drop",
+        "column_overrides": {
+            "service_fee": "drop",
+            "total_cost": "drop",
+            "room_type": "unknown",
+            "review_comment": "unknown"
+
+        }
+    },
+    "nonprofit" : {
+        "numeric": "median",
+        "string": "drop",
+        "boolean": false,
+        "datetime": "drop",
+        "id": "drop",
+        "column_overrides": {
+            "donation_amount": "0",
+            "event_attendance": "fill_zero"
+        }
+    }
+}
